@@ -43,6 +43,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: dependency-scan-repot.txt
-          path: reports/dependency-report.txt
+          path: reports/govulncheck-report.txt
           retention-days: 5
-          
+
