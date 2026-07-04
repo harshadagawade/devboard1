@@ -39,3 +39,9 @@ jobs:
     uses: ./.github/workflows/docker-push.yml
     needs: [code-quality,code-test,sonar-qube,docker-scans,secret-scanning]
     secrets: inherit
+
+  ## ---- CD -----
+  deploy:
+    needs: [docker-push]
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit  
